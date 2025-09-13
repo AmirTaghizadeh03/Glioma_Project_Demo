@@ -1,0 +1,11 @@
+Group1,Group2,p-value
+oligodendroglioma,untreatedprimary(denovo)gbm,6.10672378702941e-45
+oligodendroglioma,astrocytoma,0.003273394693548585
+oligodendroglioma,oligoastrocytoma,0.6841526619722742
+oligodendroglioma,glioblastomamultiforme(gbm),0.20909112633815363
+untreatedprimary(denovo)gbm,astrocytoma,6.901253924056089e-30
+untreatedprimary(denovo)gbm,oligoastrocytoma,1.6654685366739732e-32
+untreatedprimary(denovo)gbm,glioblastomamultiforme(gbm),0.1980124265049056
+astrocytoma,oligoastrocytoma,0.02941109437968442
+astrocytoma,glioblastomamultiforme(gbm),0.5502527189510259
+oligoastrocytoma,glioblastomamultiforme(gbm),0.4012505162130533

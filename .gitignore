@@ -1,0 +1,20 @@
+# Ignore raw data
+data/raw/
+
+# Keep processed data, results, figures
+# data/processed/
+# results/
+# figures/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore virtual environment folders
+env/
+venv/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
